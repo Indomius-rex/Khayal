@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Project Khayaal — Manifest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-default">
+  <div id="nebula-layer" aria-hidden="true"></div>
+  <canvas id="planetsCanvas"></canvas>
+  <canvas id="starsCanvas"></canvas>
+  <canvas id="dustCanvas"></canvas>
+  <canvas id="shootCanvas"></canvas>
+  <canvas id="constellationCanvas"></canvas>
+  
+
+  <canvas id="resonanceCanvas"></canvas>
+
+  <header class="topbar">
+    <h1><span class="accent">Khayaal</span></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dreamspace.html">Dream Space</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="input-panel">
+      <h2>Enter your Khayaal</h2>
+      <textarea id="khayaalInput" placeholder="Type a word, phrase, or feeling..."></textarea>
+
+      <div class="controls">
+        <button id="voiceBtn">🎙️ Speak</button>
+        <button id="manifestBtn" class="primary">✨ Manifest</button>
+        <button id="clearBtn" class="ghost">Clear</button>
+        <button id="musicToggleBtn" class="ghost">🎵 Play Music</button>
+      </div>
+
+      <div class="spotify-section">
+        <h3>🎵 Play Music from Spotify</h3>
+        <div class="spotify-controls">
+          <button id="spotifyConnectBtn" class="ghost">Connect Spotify</button>
+          <input type="text" id="spotifySongInput" placeholder="Search song name (e.g., 'Blinding Lights', 'Levitating')..." />
+          <button id="spotifyPlayBtn" class="ghost">▶ Play</button>
+        </div>
+        <small id="spotifyStatus" style="display:block; margin-top:8px; color:var(--muted);">Not connected</small>
+      </div>
+
+      <div class="youtube-section" id="youtubeControls">
+        <h3>▶ Play from YouTube</h3>
+        <div class="youtube-controls">
+          <input id="youtubeInput" placeholder="Paste YouTube URL or search term" />
+          <button id="youtubePlayBtn" class="ghost">Play URL</button>
+          <button id="youtubeSearchBtn" class="primary">Search & Play</button>
+          <button id="youtubeOpenSearchBtn" class="ghost" title="Open YouTube search in a new tab">Open Search</button>
+          <button id="youtubeCheckEmbedBtn" class="ghost" title="Check embeddability of the current URL">Check Embed</button>
+          <label style="display:inline-flex;align-items:center;gap:8px;margin-left:8px;font-size:13px;color:var(--muted)">
+            <input type="checkbox" id="youtubeAutoTop" style="transform:scale(1.0);margin-right:6px"> Auto play top result
+          </label>
+        </div>
+          <small id="youtubeStatus" style="display:block;margin-top:8px;color:var(--muted);">Paste a YouTube URL (or set a YouTube API key to enable search)</small>
+          <div style="margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+            <input id="youtubeApiKeyInput" placeholder="YouTube API key (optional)" style="flex:1;padding:6px;border-radius:6px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit;font-size:13px">
+            <button id="youtubeSetKeyBtn" class="ghost" style="padding:6px 10px">Set Key</button>
+              <button id="youtubeTestKeyBtn" class="ghost" style="padding:6px 10px">Test Key</button>
+            <button id="youtubeClearKeyBtn" class="ghost" style="padding:6px 10px">Clear</button>
+          </div>
+            <div style="margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+              <div id="youtubeKeyStatus" style="font-size:13px;color:var(--muted)"></div>
+            </div>
+        <div id="youtubeEmbedWrap"></div>
+      </div>
+
+      <p class="hint">Tip: try single words like <em>hope</em>, <em>anger</em>, <em>dream</em>.</p>
+    </section>
+
+    <section class="visual-panel">
+      <div class="spectrum-wrap">
+        <canvas id="spectrumCanvas" class="spectrum-canvas" aria-hidden="true"></canvas>
+        <div id="poem" class="poem">Your Khayaal will appear here...</div>
+      </div>
+    </section>
+
+    <section class="settings">
+      <label><input type="checkbox" id="voiceAuto" /> Auto-play sound on manifest</label>
+      <label><input type="checkbox" id="saveAuto" checked /> Save Khayaal to Dream Space</label>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Project Khayaal — Where thoughts become reality</small>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

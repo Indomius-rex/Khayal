@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Project Khayaal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-default">
+  <div id="nebula-layer" aria-hidden="true"></div>
+  <canvas id="planetsCanvas" class="layer-canvas" data-z="-5"></canvas>
+  <canvas id="starsCanvas" class="layer-canvas" data-z="-4"></canvas>
+  <canvas id="dustCanvas" class="layer-canvas" data-z="-3"></canvas>
+  <canvas id="shootCanvas" class="layer-canvas" data-z="-2"></canvas>
+  <canvas id="constellationCanvas" class="layer-canvas" data-z="-1"></canvas>
+  <canvas id="resonanceCanvas"></canvas>
+
+  <header class="topbar">
+    <h1>About — Project <span class="accent">Khayaal</span></h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dreamspace.html">Dream Space</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container about about-page">
+    <section class="about-hero">
+      <div class="about-inner">
+        <h2>Concept</h2>
+        <p class="lead">
+          Project Khayaal transforms imagination into a living visual and sonic experience.
+          Users type or speak a thought ("Khayaal"). The site analyzes the text, chooses a mood,
+          then generates color, animation, and sound — creating a short poetic reflection.
+        </p>
+      </div>
+    </section>
+
+    <section class="about-features">
+      <h3>Features</h3>
+    <ul>
+      <li><strong>Voice of Khayaal</strong> — speak instead of typing (Web Speech API).</li>
+      <li><strong>MoodWave</strong> — keyword-based emotion mapping to colors and tones.</li>
+      <li><strong>Dream Replay</strong> — saved Khayaals in Dream Space; replay the full effect.</li>
+      <li><strong>Visual Resonance</strong> — ambient globe reacts to the sound and user movement.</li>
+    </ul>
+  </main>
+
+  <footer class="footer">
+    <small>Project Khayaal — imagination meets code</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

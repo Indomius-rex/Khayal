@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dream Space — Project Khayaal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-default">
+  <header class="topbar">
+    <h1>Dream Space</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dreamspace.html">Dream Space</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container dreamspace-center">
+    <section class="gallery-panel centered">
+      <h2>Your Saved Khayaals</h2>
+      <div id="gallery" class="grid">
+        <!-- cards inserted by JS -->
+      </div>
+
+      <div class="gallery-controls">
+        <button id="clearAll" class="danger">Clear All</button>
+      </div>
+    </section>
+
+    <section class="replay-panel centered">
+      <canvas id="replayCanvas"></canvas>
+      <div id="replayPoem" class="poem">Select a Khayaal card to replay its visualization...</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Dream Space — revisit your Khayaals</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
